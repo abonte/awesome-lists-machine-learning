@@ -77,6 +77,11 @@ ML applied to specific fields.
   <img align="right" src="https://img.shields.io/github/last-commit/jivoi/awesome-ml-for-cybersecurity" alt="GitHub last commit">\
   Tools and resources related to the use of machine learning for cyber security
 
+* [Embodied AI and robotics](https://github.com/fendouai/awesome-embodied-ai)
+  <img align="right" src="https://img.shields.io/github/stars/fendouai/awesome-embodied-ai" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/last-commit/fendouai/awesome-embodied-ai" alt="GitHub last commit">\
+  Robot learning tools, datasets, benchmarks and hardware references
+
 ## ML Sub-fields
   
 * [Multimodal machine learning](https://github.com/pliang279/awesome-multimodal-ml)
